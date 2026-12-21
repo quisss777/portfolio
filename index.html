@@ -5,123 +5,268 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Амир Тухватуллин — портфолио</title>
   <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="header">
-  <div class="container header-inner">
-    <a class="logo" href="#">Амир Тухватуллин</a>
-    <nav class="menu">
+  <div class="container header__inner">
+    <a class="logo" href="#top">
+      <span class="logo__mark">АТ</span>
+      <span>Амир Тухватуллин</span>
+    </a>
+    <nav class="nav">
       <a href="#about">Обо мне</a>
-      <a href="#skills">Что умею</a>
+      <a href="#skills">Навыки</a>
       <a href="#works">Работы</a>
       <a href="#study">Учёба</a>
-      <a href="#contacts">Контакты</a>
     </nav>
+    <a class="header__btn" href="#contacts">Связаться</a>
   </div>
 </header>
 
 <main>
 
-  <section class="intro">
-    <div class="container intro-inner">
-      <div class="avatar">АТ</div>
-      <div>
-        <h1>Привет, меня зовут Амир</h1>
-        <p>Я студент 1 курса TOP IT College из Альметьевска. Учусь на разработчика программного обеспечения. Сейчас изучаю C++, Python и делаю сайты на HTML и CSS.</p>
-        <p class="intro-links">
-          <a class="button" href="#works">Мои работы</a>
-          <a href="https://github.com/quisss777" target="_blank" rel="noopener">Мой GitHub</a>
-        </p>
+  <section class="cover" id="top">
+    <div class="cover__shape cover__shape--one"></div>
+    <div class="cover__shape cover__shape--two"></div>
+    <div class="cover__shape cover__shape--three"></div>
+
+    <div class="container cover__inner">
+      <div class="cover__text">
+        <span class="cover__label">Портфолио студента</span>
+        <h1>Привет,<br>меня зовут <span>Амир</span></h1>
+        <p>Учусь в TOP IT College в Альметьевске на разработчика программного обеспечения. Делаю первые проекты и учусь веб-разработке.</p>
+        <div class="cover__buttons">
+          <a class="btn btn--yellow" href="#works">Смотреть работы</a>
+          <a class="btn btn--outline" href="https://github.com/quisss777" target="_blank" rel="noopener">Мой GitHub</a>
+        </div>
+      </div>
+
+      <div class="cover__art" aria-hidden="true">
+        <svg viewBox="0 0 520 430" role="img" aria-label="Рисунок ноутбука с кодом">
+          <circle cx="430" cy="70" r="62" fill="#ffd166" opacity="0.9"/>
+          <circle cx="70" cy="350" r="46" fill="#60a5fa" opacity="0.7"/>
+          <path d="M460 200 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z" fill="#ffffff" opacity="0.8"/>
+          <path d="M65 90 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" fill="#ffffff" opacity="0.55"/>
+
+          <rect x="62" y="82" width="370" height="262" rx="16" fill="#ffffff"/>
+          <rect x="62" y="82" width="370" height="42" rx="16" fill="#e8eefb"/>
+          <rect x="62" y="110" width="370" height="14" fill="#e8eefb"/>
+          <circle cx="86" cy="103" r="5" fill="#ff6b6b"/>
+          <circle cx="102" cy="103" r="5" fill="#ffd166"/>
+          <circle cx="118" cy="103" r="5" fill="#4ade80"/>
+          <rect x="150" y="96" width="110" height="14" rx="7" fill="#d6e0f5"/>
+
+          <rect x="88" y="148" width="140" height="12" rx="6" fill="#2f6fd0"/>
+          <rect x="88" y="172" width="220" height="10" rx="5" fill="#cbd5e1"/>
+          <rect x="88" y="192" width="185" height="10" rx="5" fill="#cbd5e1"/>
+          <rect x="88" y="212" width="245" height="10" rx="5" fill="#e2e8f0"/>
+          <rect x="112" y="232" width="170" height="10" rx="5" fill="#e2e8f0"/>
+          <rect x="112" y="252" width="205" height="10" rx="5" fill="#cbd5e1"/>
+          <rect x="112" y="272" width="120" height="10" rx="5" fill="#ffd166"/>
+          <rect x="88" y="296" width="90" height="26" rx="13" fill="#2f6fd0"/>
+
+          <rect x="256" y="150" width="148" height="88" rx="12" fill="#f1f5ff"/>
+          <rect x="274" y="168" width="70" height="10" rx="5" fill="#2f6fd0"/>
+          <rect x="274" y="188" width="110" height="8" rx="4" fill="#cbd5e1"/>
+          <rect x="274" y="204" width="86" height="8" rx="4" fill="#cbd5e1"/>
+          <rect x="274" y="222" width="54" height="8" rx="4" fill="#ffd166"/>
+
+          <rect x="30" y="344" width="434" height="16" rx="8" fill="#dbe5f7"/>
+          <rect x="140" y="344" width="214" height="8" rx="4" fill="#c5d3ee"/>
+
+          <g filter="none">
+            <rect x="300" y="36" width="142" height="54" rx="14" fill="#ffffff"/>
+            <circle cx="328" cy="63" r="12" fill="#2f6fd0"/>
+            <rect x="348" y="50" width="70" height="10" rx="5" fill="#1e293b"/>
+            <rect x="348" y="67" width="46" height="8" rx="4" fill="#94a3b8"/>
+          </g>
+
+          <g>
+            <rect x="20" y="250" width="144" height="54" rx="14" fill="#ffffff"/>
+            <circle cx="48" cy="277" r="12" fill="#ffd166"/>
+            <rect x="68" y="264" width="70" height="10" rx="5" fill="#1e293b"/>
+            <rect x="68" y="281" width="46" height="8" rx="4" fill="#94a3b8"/>
+          </g>
+        </svg>
       </div>
     </div>
   </section>
 
   <section class="section" id="about">
-    <div class="container">
-      <h2>Обо мне</h2>
-      <p>Учусь в TOP IT College (Академия ТОП) в Альметьевске, направление «Разработка программного обеспечения». В колледже прохожу C++, а дома дополнительно занимаюсь Python по курсу CS50P и разбираюсь в веб-технологиях.</p>
-      <p>Мне интересно понимать, как работают программы и интернет: от HTTP-запросов и DNS до алгоритмов. В будущем хочу заниматься кибербезопасностью и искусственным интеллектом. Для этого я составил себе план обучения и веду конспекты.</p>
-      <ul class="facts">
-        <li><b>Город:</b> Альметьевск, Республика Татарстан</li>
-        <li><b>Учёба:</b> TOP IT College, 1 курс</li>
-        <li><b>Направление:</b> Разработка программного обеспечения</li>
-        <li><b>Английский:</b> A2–B1, читаю документацию</li>
-      </ul>
+    <div class="container about__grid">
+      <div class="about__text">
+        <span class="section-label">Обо мне</span>
+        <h2>Немного о себе</h2>
+        <p>Учусь в TOP IT College (Академия ТОП) в Альметьевске, направление «Разработка программного обеспечения».</p>
+        <p>Делаю первые шаги в веб-разработке: учусь верстать сайты, работать с Git и публиковать проекты на GitHub.</p>
+      </div>
+
+      <div class="about__cards">
+        <div class="info-card">
+          <span>Город</span>
+          <b>Альметьевск</b>
+        </div>
+        <div class="info-card">
+          <span>Учёба</span>
+          <b>TOP IT College</b>
+          <small>1 курс</small>
+        </div>
+        <div class="info-card">
+          <span>Направление</span>
+          <b>Разработка ПО</b>
+        </div>
+        <div class="info-card">
+          <span>Английский</span>
+          <b>A2–B1</b>
+          <small>читаю документацию</small>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section gray" id="skills">
+  <section class="section section--tint" id="skills">
     <div class="container">
-      <h2>Что умею</h2>
-      <p>Пока только учусь, но стараюсь всё сразу пробовать на практике.</p>
-      <ul class="skills">
-        <li><b>C++</b> — решаю учебные задачи, разбираюсь с синтаксисом, алгоритмами и основами ООП.</li>
-        <li><b>Python</b> — прошёл основы по CS50P: функции, файлы, исключения, регулярные выражения, тестирование.</li>
-        <li><b>HTML и CSS</b> — умею делать простые адаптивные страницы. Этот сайт сверстал сам.</li>
-        <li><b>Git и GitHub</b> — сохраняю проекты в репозиториях, публикую сайты на GitHub Pages.</li>
-        <li><b>Основы сетей</b> — знаю, что такое HTTP, DNS, IP-адрес и как клиент общается с сервером.</li>
-        <li><b>Markdown и Obsidian</b> — оформляю конспекты и учебный план.</li>
-      </ul>
-    </div>
-  </section>
+      <div class="section-head">
+        <span class="section-label">Навыки</span>
+        <h2>Что я умею</h2>
+        <p>Пока только учусь, но стараюсь всё сразу пробовать на практике.</p>
+      </div>
 
-  <section class="section" id="works">
-    <div class="container">
-      <h2>Мои работы</h2>
-      <div class="works">
-        <article class="work">
-          <h3>Сайт-портфолио</h3>
-          <p>Этот сайт. Сделал его на HTML и CSS, чтобы рассказать о себе и выложить ссылки на работы. Опубликован на GitHub Pages.</p>
-          <p class="small">HTML, CSS, GitHub Pages</p>
+      <div class="skill-cards">
+        <article class="skill-card">
+          <div class="skill-card__icon skill-card__icon--blue">Py</div>
+          <h3>Python</h3>
+          <p>Прошёл основы по CS50P: функции, файлы, исключения, регулярные выражения, тестирование.</p>
         </article>
-        <article class="work">
-          <h3>Конспекты CS50P</h3>
-          <p>Конспекты по курсу Harvard CS50P на русском: 10 недель, примеры кода и разборы задач. Помогают повторять Python.</p>
-          <p class="small">Python, Markdown</p>
+        <article class="skill-card">
+          <div class="skill-card__icon skill-card__icon--yellow">&lt;/&gt;</div>
+          <h3>HTML и CSS</h3>
+          <p>Умею делать простые адаптивные страницы. Этот сайт сверстал сам.</p>
         </article>
-        <article class="work">
-          <h3>Учебный план в Obsidian</h3>
-          <p>Сделал себе план обучения в Obsidian: цели на несколько месяцев, шаблоны для заметок и словарь терминов. Так проще следить за прогрессом.</p>
-          <p class="small">Obsidian, Markdown, Git</p>
-        </article>
-        <article class="work">
-          <h3>Проект на будущее</h3>
-          <p>Планирую сделать проект по сетям или безопасности. Пока выбираю идею: карта задержек интернета или проверка безопасности LLM-приложений.</p>
-          <p class="small">В планах</p>
+        <article class="skill-card">
+          <div class="skill-card__icon skill-card__icon--green">⑂</div>
+          <h3>Git и GitHub</h3>
+          <p>Сохраняю проекты в репозиториях и публикую сайты на GitHub Pages.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section gray" id="study">
+  <section class="section" id="works">
     <div class="container">
-      <h2>Учёба</h2>
-      <ol class="study">
-        <li><b>2026 — сейчас:</b> TOP IT College, 1 курс, «Разработка программного обеспечения». C++, HTML/CSS, основы архитектуры.</li>
-        <li><b>Параллельно:</b> курс Harvard CS50P, Git и GitHub, основы сетей и веба.</li>
-        <li><b>Цель на 2027 год:</b> сделать первый серьёзный проект и попробовать себя в стажировке.</li>
-      </ol>
+      <div class="section-head">
+        <span class="section-label">Портфолио</span>
+        <h2>Мои работы</h2>
+        <p>Проекты, которые я сделал во время учёбы.</p>
+      </div>
+
+      <div class="work-cards">
+        <article class="work-card">
+          <div class="work-card__cover work-card__cover--blue">
+            <span>&lt;/&gt;</span>
+          </div>
+          <div class="work-card__body">
+            <h3>Сайт-портфолио</h3>
+            <p>Этот сайт. Сделал его на HTML и CSS, чтобы рассказать о себе и выложить ссылки на работы. Опубликован на GitHub Pages.</p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>GitHub Pages</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card__cover work-card__cover--violet">
+            <span>Py</span>
+          </div>
+          <div class="work-card__body">
+            <h3>Конспекты CS50P</h3>
+            <p>Конспекты по курсу Harvard CS50P на русском: 10 недель, примеры кода и разборы задач. Помогают повторять Python.</p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Markdown</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card__cover work-card__cover--yellow">
+            <span>✓</span>
+          </div>
+          <div class="work-card__body">
+            <h3>Учебный план</h3>
+            <p>Составил себе план обучения: цели на несколько месяцев, шаблоны для заметок и список тем. Так проще следить за прогрессом.</p>
+            <div class="tags">
+              <span>Obsidian</span>
+              <span>Git</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="study">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Обучение</span>
+        <h2>Учёба</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step__num">01</span>
+          <div>
+            <h3>2026 — сейчас</h3>
+            <p>TOP IT College, 1 курс, «Разработка программного обеспечения».</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step__num">02</span>
+          <div>
+            <h3>Параллельно</h3>
+            <p>Курс Harvard CS50P, Git и GitHub, практика в HTML и CSS.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step__num">03</span>
+          <div>
+            <h3>Цель на 2027 год</h3>
+            <p>Сделать первый серьёзный проект и попробовать себя в стажировке.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section" id="contacts">
     <div class="container">
-      <h2>Контакты</h2>
-      <p>Со мной можно связаться через GitHub — там же лежат исходники сайта и других работ.</p>
-      <ul class="contacts">
-        <li><b>GitHub:</b> <a href="https://github.com/quisss777" target="_blank" rel="noopener">github.com/quisss777</a></li>
-        <li><b>Город:</b> Альметьевск, Республика Татарстан</li>
-      </ul>
+      <div class="contact-box">
+        <div class="contact-box__text">
+          <span class="section-label section-label--light">Контакты</span>
+          <h2>Давайте знакомиться</h2>
+          <p>Со мной можно связаться через GitHub — там же лежат исходники сайта и других работ.</p>
+        </div>
+        <div class="contact-box__actions">
+          <a class="btn btn--white" href="https://github.com/quisss777" target="_blank" rel="noopener">github.com/quisss777</a>
+          <span class="contact-box__city">Альметьевск, Республика Татарстан</span>
+        </div>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div class="container">
-    © 2026 Амир Тухватуллин. Сделано на HTML и CSS.
+  <div class="container footer__inner">
+    <span>© 2026 Амир Тухватуллин</span>
+    <span>Сделано на HTML и CSS</span>
   </div>
 </footer>
 
